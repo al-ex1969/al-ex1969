@@ -1,4 +1,0 @@
-<a href="../index.html" class="return-link">← Вернуться к оглавлению</a>
-<div class="chapter-content">
-<!-- Сюда вы вставляете текст конкретной главы -->
-</div>
