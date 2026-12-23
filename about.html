@@ -9,11 +9,22 @@
 </head>
 <body>
 
-  <!-- ===== ШАПКА ===== -->
+    <!-- ===== ШАПКА ===== -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="logo">Александр Семенович</a>
-      <nav class="nav">
+
+      <!-- Скрытый чекбокс-переключатель -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" hidden>
+
+      <!-- Кнопка-бургер -->
+      <label for="nav-toggle" class="nav-burger" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav" aria-label="Основная навигация">
         <a href="index.html">На главную</a>
         <a href="index.html#services">Услуги</a>
         <a href="index.html#blog">О финансовых моделях</a>
